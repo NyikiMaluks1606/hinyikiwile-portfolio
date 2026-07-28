@@ -1,36 +1,153 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 💼 Hinyikiwile Maluleke | Software Developer Portfolio
 
-## Getting Started
+Welcome to my personal developer portfolio!
 
-First, run the development server:
+This portfolio showcases my background, technical skills, academic achievements, and software development projects. It serves as a central place where recruiters, employers, and fellow developers can learn more about me and explore the work I've built throughout my journey as an Information Technology student.
+
+## 🌐 Live Website
+
+**Portfolio:** https://your-vercel-url.vercel.app
+
+---
+
+## 👨‍💻 About Me
+
+I am a final-year BSc Information Technology student at North-West University with a strong interest in software development, backend engineering, and enterprise application development.
+
+I enjoy designing and building software that solves real-world problems while continuously improving my programming, problem-solving, and software engineering skills.
+
+I am currently seeking graduate and internship opportunities where I can contribute, learn from experienced developers, and continue growing as a software engineer.
+
+---
+
+## ✨ Portfolio Features
+
+- Responsive modern UI
+- Cyber-inspired design with neon aesthetics
+- Downloadable CV
+- Professional project showcase
+- Skills and technologies overview
+- Education section
+- Contact information
+- Links to GitHub repositories
+- Project documentation downloads
+
+---
+
+## 🛠️ Technologies Used
+
+### Frontend
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+### Development Tools
+
+- Visual Studio Code
+- Git
+- GitHub
+
+### Deployment
+
+- Vercel
+
+---
+
+## 📂 Featured Projects
+
+Some of the projects showcased include:
+
+- Enterprise Network Infrastructure Design
+- Authentication System *(In Development)*
+- Student Management System *(Planned)*
+- File Upload System *(Planned)*
+- AI Mini Application *(Planned)*
+- Task Manager API *(Planned)*
+- Productivity Dashboard *(Planned)*
+- E-Commerce Store *(Planned)*
+
+More projects will be added as they are completed.
+
+---
+
+## 📄 Resume
+
+A downloadable copy of my CV is available directly from the portfolio website.
+
+---
+
+## 📫 Contact
+
+**Email:** hinyikiwile17@gmail.com
+
+**LinkedIn:**  
+https://www.linkedin.com/in/hinyikiwile-maluleke-10a4403b1
+
+**GitHub:**  
+https://github.com/NyikiMaluks1606
+
+---
+
+## 🚀 Running the Project Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/NyikiMaluks1606/hinyikiwile-portfolio.git
+```
+
+Navigate into the project:
+
+```bash
+cd hinyikiwile-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser and visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🎯 Future Improvements
 
-To learn more about Next.js, take a look at the following resources:
+- Dark/Light mode toggle
+- Blog section
+- Project filtering
+- Animations
+- Contact form with email integration
+- GitHub activity integration
+- Interactive project timeline
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📜 License
 
-## Deploy on Vercel
+This project is licensed under the MIT License.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👤 Author
+
+**Hinyikiwile Maluleke**
+
+BSc Information Technology (Final Year)
+
+Aspiring Software Developer
+
+GitHub: https://github.com/NyikiMaluks1606
