@@ -6,7 +6,7 @@ This portfolio showcases my background, technical skills, academic achievements,
 
 ## 🌐 Live Website
 
-**Portfolio:** hinyikiwile-portfolio.vercel.app
+**Portfolio:** hinyikiwile-portfolio.vercel.app 
 
 ---
 
