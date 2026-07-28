@@ -6,7 +6,7 @@ This portfolio showcases my background, technical skills, academic achievements,
 
 ## 🌐 Live Website
 
-**Portfolio:** https://your-vercel-url.vercel.app
+**Portfolio:** hinyikiwile-portfolio.vercel.app
 
 ---
 
@@ -61,12 +61,6 @@ Some of the projects showcased include:
 
 - Enterprise Network Infrastructure Design
 - Authentication System *(In Development)*
-- Student Management System *(Planned)*
-- File Upload System *(Planned)*
-- AI Mini Application *(Planned)*
-- Task Manager API *(Planned)*
-- Productivity Dashboard *(Planned)*
-- E-Commerce Store *(Planned)*
 
 More projects will be added as they are completed.
 
