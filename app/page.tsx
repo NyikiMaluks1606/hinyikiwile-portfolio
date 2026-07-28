@@ -1,65 +1,266 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
+    <main className="relative min-h-screen bg-black text-white overflow-x-hidden">
+
+      {/* 🌌 Background Glow */}
+      <div className="fixed inset-0 -z-10">
+        <div className="absolute inset-0 bg-black"></div>
+
+        <div className="absolute top-[-200px] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-500 opacity-20 blur-[120px] rounded-full"></div>
+
+        <div className="absolute bottom-[-200px] right-[-100px] w-[500px] h-[500px] bg-purple-600 opacity-20 blur-[120px] rounded-full"></div>
+
+        <div className="absolute top-[30%] left-[-150px] w-[400px] h-[400px] bg-cyan-400 opacity-10 blur-[120px] rounded-full"></div>
+      </div>
+
+      {/* 🌐 NAVBAR */}
+      <nav className="fixed top-0 left-0 w-full z-50 bg-black/40 backdrop-blur-md border-b border-gray-800">
+        <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+
+          <div className="text-cyan-400 font-bold tracking-wide">
+            HINYIKIWILE MALULEKE
+          </div>
+
+          <div className="hidden md:flex gap-6 text-sm items-center">
+
+            <a href="#home" className="text-gray-300 hover:text-cyan-400 transition">Home</a>
+            <a href="#projects" className="text-gray-300 hover:text-cyan-400 transition">Projects</a>
+            <a href="#skills" className="text-gray-300 hover:text-purple-400 transition">Skills</a>
+            <a href="#education" className="text-gray-300 hover:text-green-400 transition">Education</a>
+            <a href="#contact" className="text-gray-300 hover:text-cyan-400 transition">Contact</a>
+
+            {/* 📄 CV BUTTON */}
             <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              href="/cv.pdf"
+              download
+              className="ml-4 px-4 py-1 rounded-lg border border-cyan-400 text-cyan-300 hover:bg-cyan-400 hover:text-black transition shadow-[0_0_15px_rgba(34,211,238,0.3)]"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+              Download CV
+            </a>
+
+          </div>
+
+        </div>
+      </nav>
+
+      {/* 🏠 HERO */}
+      <section id="home" className="min-h-screen flex flex-col items-center justify-center text-center px-6 pt-24">
+
+        <h1 className="text-5xl font-bold mb-4 text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 drop-shadow-[0_0_20px_rgba(56,189,248,0.5)]">
+          Hi, I'm Hinyikiwile Maluleke 
+        </h1>
+
+        <p className="text-cyan-300 mb-2 text-lg tracking-wide">
+          &gt; BSc IT Final-Year Student | Aspiring Software Developer
+        </p>
+
+        <div className="border border-gray-800 bg-black/40 backdrop-blur-md p-5 rounded-xl max-w-2xl mb-8">
+          <p className="text-gray-300 leading-relaxed">
+            Final-year Information Technology student with a strong foundation in software development and object-oriented programming.
+            Passionate about building real-world systems and continuously improving technical skills.
+            Currently focused on bridging academic knowledge with industry-grade development practices.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+
+        <div className="flex gap-4">
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#projects"
+            className="px-6 py-2 rounded-xl font-medium border border-cyan-400 text-cyan-300 hover:bg-cyan-400 hover:text-black transition"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+            View Projects
           </a>
+
           <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
+            className="px-6 py-2 rounded-xl font-medium border border-purple-500 text-purple-300 hover:bg-purple-500 hover:text-black transition"
           >
-            Documentation
+            Contact Me
           </a>
         </div>
-      </main>
+
+      </section>
+
+      {/* 💼 PROJECTS */}
+      <section id="projects" className="py-20 px-6 max-w-6xl mx-auto">
+
+        <h2 className="text-3xl font-bold mb-10 text-center text-cyan-300">
+          My Projects
+        </h2>
+
+        
+
+          <div className="bg-black/40 backdrop-blur-md p-6 rounded-2xl border border-gray-800 hover:border-cyan-400 transition hover:shadow-[0_0_25px_rgba(34,211,238,0.2)]">
+
+            <h3 className="text-xl font-semibold mb-2 text-cyan-400">
+              Enterprise Network Infrastructure Design
+            </h3>
+
+          <p className="text-gray-300 text-sm leading-relaxed mb-5">
+            Designed and simulated a secure, scalable enterprise network using Cisco Packet Tracer.
+            Configured VLANs, routers, switches, DHCP, and DNS services to support 50+ devices.
+            Implemented network segmentation to improve security, optimize performance, and ensure reliable communication across the network.
+          </p>
+
+          <div className="flex flex-wrap gap-3">
+
+            <a
+              href="https://github.com/tibz-dev/office-network-design-cmpg315"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-4 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-black font-medium transition"
+            >
+              View Project
+            </a>
+
+            <a
+              href="/docs/Enterprise-Network-Infrastructure-Design.pdf"
+              target="_blank"
+              className="px-4 py-2 rounded-lg border border-purple-400 text-purple-300 hover:bg-purple-500 hover:text-black transition"
+            >
+              View Documentation
+            </a>
+
+          </div>
+
+        </div>
+      </section>
+
+      {/* 🧠 SKILLS */}
+      <section id="skills" className="py-20 text-center px-6 max-w-6xl mx-auto">
+
+  <h2 className="text-3xl font-bold mb-10 text-cyan-400">
+    Skills
+  </h2>
+
+  <div className="grid md:grid-cols-2 gap-6 text-left">
+
+    {/* Languages */}
+    <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-cyan-400 transition">
+      <h3 className="text-xl font-semibold mb-4 text-cyan-300">
+        Languages
+      </h3>
+      <p className="text-gray-300 leading-relaxed">
+        Java, C#, Python, C++
+      </p>
     </div>
+
+    {/* Backend & Web */}
+    <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-purple-400 transition">
+      <h3 className="text-xl font-semibold mb-4 text-purple-300">
+        Backend & Web
+      </h3>
+      <p className="text-gray-300 leading-relaxed">
+        Spring Boot, REST APIs, Maven, HTML, CSS, JavaScript
+      </p>
+    </div>
+
+    {/* Tools */}
+    <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-green-400 transition">
+      <h3 className="text-xl font-semibold mb-4 text-green-300">
+        Tools
+      </h3>
+      <p className="text-gray-300 leading-relaxed">
+        IntelliJ IDEA, VS Code, Git, GitHub, BlueJ, Code::Blocks
+      </p>
+    </div>
+
+    {/* Databases */}
+    <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-yellow-400 transition">
+      <h3 className="text-xl font-semibold mb-4 text-yellow-300">
+        Databases
+      </h3>
+      <p className="text-gray-300 leading-relaxed">
+        SQL Fundamentals, MySQL
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+      {/* 🎓 EDUCATION */}
+      <section id="education" className="py-20 text-center px-6">
+
+  <h2 className="text-3xl font-bold mb-8 text-green-400">
+    Education
+  </h2>
+
+  <div className="max-w-2xl mx-auto bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-green-400 transition text-left">
+
+    <p className="text-xl font-semibold text-white">
+      North West University (2022 - Present)
+    </p>
+
+    <p className="text-gray-300 mt-1">
+      BSc Information Technology — Final Year
+    </p>
+
+    <p className="text-gray-400 mt-4 leading-relaxed text-sm">
+      This degree provides a strong foundation in software development, systems analysis, database design, and computer networks.
+      Throughout the program, I have gained practical experience in object-oriented programming, web development, and problem-solving using multiple programming languages.
+      The curriculum emphasizes both theoretical computer science principles and hands-on software engineering practices, preparing students for real-world IT and development roles.
+    </p>
+
+  </div>
+
+</section>
+
+      {/* 📞 CONTACT */}
+      <section id="contact" className="py-20 text-center px-6">
+
+  <h2 className="text-3xl font-bold mb-8 text-cyan-400">
+    Contact
+  </h2>
+
+  <div className="max-w-2xl mx-auto bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-cyan-400 transition text-left space-y-4">
+
+    {/* Cell */}
+    <div className="flex items-center gap-3">
+      <span className="text-cyan-400">📱</span>
+      <p className="text-gray-300">
+        <span className="text-white font-semibold">Cell:</span> 081 327 4259
+      </p>
+    </div>
+
+    {/* Email */}
+    <div className="flex items-center gap-3">
+      <span className="text-purple-400">📧</span>
+      <a
+        href="mailto:hinyikiwile17@gmail.com"
+        className="text-gray-300 hover:text-purple-400 transition"
+      >
+        <span className="text-white font-semibold">Email:</span> hinyikiwile17@gmail.com
+      </a>
+    </div>
+
+    {/* LinkedIn */}
+    <div className="flex items-center gap-3">
+      <span className="text-blue-400">💼</span>
+      <a
+        href="https://www.linkedin.com/in/hinyikiwile-maluleke-10a4403b1?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+        target="_blank"
+        className="text-gray-300 hover:text-blue-400 transition break-all"
+      >
+        <span className="text-white font-semibold">LinkedIn:</span> View Profile
+      </a>
+    </div>
+
+    {/* GitHub */}
+    <div className="flex items-center gap-3">
+      <span className="text-green-400">💻</span>
+      <a
+        href="https://github.com/NyikiMaluks1606"
+        target="_blank"
+        className="text-gray-300 hover:text-green-400 transition break-all"
+      >
+        <span className="text-white font-semibold">GitHub:</span> View Repositories
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+    </main>
   );
 }
