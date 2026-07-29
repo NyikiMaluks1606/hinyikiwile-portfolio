@@ -51,7 +51,7 @@ export default function Home() {
         </h1>
 
         <p className="text-cyan-300 mb-2 text-lg tracking-wide">
-          &gt; BSc IT Final-Year Student | Aspiring Software Developer
+          &gt; BSc IT Final-Year Student | Software Developer
         </p>
 
         <div className="border border-gray-800 bg-black/40 backdrop-blur-md p-5 rounded-xl max-w-2xl mb-8">
