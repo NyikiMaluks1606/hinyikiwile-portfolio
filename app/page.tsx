@@ -1,7 +1,9 @@
 export default function Home() {
   return (
     <main className="relative min-h-screen bg-black text-white overflow-x-hidden">
-
+        <h1 className="text-red-500 text-6xl">
+          TEST VERSION
+        </h1>
       {/* 🌌 Background Glow */}
       <div className="fixed inset-0 -z-10">
         <div className="absolute inset-0 bg-black"></div>
@@ -56,9 +58,11 @@ export default function Home() {
 
         <div className="border border-gray-800 bg-black/40 backdrop-blur-md p-5 rounded-xl max-w-2xl mb-8">
           <p className="text-gray-300 leading-relaxed">
-            Final-year Information Technology student with a strong foundation in software development and object-oriented programming.
-            Passionate about building real-world systems and continuously improving technical skills.
-            Currently focused on bridging academic knowledge with industry-grade development practices.
+            I'm a final-year Information Technology student at North-West University with
+            a passion for backend software engineering, cybersecurity and enterprise
+            application development. I enjoy building secure, scalable software using
+            Java, Spring Boot, SQL and modern development practices while continuously
+            expanding my skills through real-world projects.
           </p>
         </div>
 
@@ -87,7 +91,73 @@ export default function Home() {
           My Projects
         </h2>
 
-        
+          {/* SecureAuth */}
+
+          <div className="bg-black/40 backdrop-blur-md p-6 rounded-2xl border border-yellow-500 hover:border-cyan-400 transition hover:shadow-[0_0_25px_rgba(34,211,238,0.2)]">
+
+            <div className="flex justify-between items-center mb-3">
+
+              <h3 className="text-xl font-semibold text-cyan-400">
+                SecureAuth System
+              </h3>
+
+              <span className="px-3 py-1 rounded-full bg-yellow-500/20 text-yellow-300 text-xs">
+                🟡 In Progress
+              </span>
+
+            </div>
+
+            <p className="text-gray-300 text-sm leading-relaxed mb-5">
+              A modern authentication and authorization REST API built with Java,
+              Spring Boot and Spring Security. The application provides secure user
+              registration, BCrypt password hashing, JWT authentication and a layered
+              architecture following enterprise software development best practices.
+            </p>
+
+            <div className="flex flex-wrap gap-2 mb-5">
+
+              {[
+                "Java 21",
+                "Spring Boot",
+                "Spring Security",
+                "JWT",
+                "BCrypt",
+                "MySQL",
+                "REST API",
+                "JPA",
+                "Hibernate",
+                "Maven"
+              ].map((tech) => (
+                <span
+                  key={tech}
+                  className="px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500 text-cyan-300 text-xs"
+                >
+                  {tech}
+                </span>
+              ))}
+
+            </div>
+
+            <div className="flex flex-wrap gap-3">
+
+              <a
+                href="https://github.com/NyikiMaluks1606/secure-auth-system"
+                target="_blank"
+                className="px-4 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-black font-medium transition"
+              >
+                View Project
+              </a>
+
+              <button
+                disabled
+                className="px-4 py-2 rounded-lg bg-gray-700 text-gray-400 cursor-not-allowed"
+              >
+                Live Demo (Coming Soon)
+              </button>
+
+            </div>
+
+          </div>
 
           <div className="bg-black/40 backdrop-blur-md p-6 rounded-2xl border border-gray-800 hover:border-cyan-400 transition hover:shadow-[0_0_25px_rgba(34,211,238,0.2)]">
 
@@ -128,53 +198,63 @@ export default function Home() {
       {/* 🧠 SKILLS */}
       <section id="skills" className="py-20 text-center px-6 max-w-6xl mx-auto">
 
-  <h2 className="text-3xl font-bold mb-10 text-cyan-400">
-    Skills
-  </h2>
+        <h2 className="text-3xl font-bold mb-10 text-cyan-400">
+          Skills
+        </h2>
 
-  <div className="grid md:grid-cols-2 gap-6 text-left">
+        <div className="grid md:grid-cols-2 gap-6 text-left">
 
-    {/* Languages */}
-    <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-cyan-400 transition">
-      <h3 className="text-xl font-semibold mb-4 text-cyan-300">
-        Languages
-      </h3>
-      <p className="text-gray-300 leading-relaxed">
-        Java, C#, Python, C++
-      </p>
-    </div>
+          {/* Languages */}
+          <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-cyan-400 transition">
+            <h3 className="text-xl font-semibold mb-4 text-cyan-300">
+              Languages
+            </h3>
+            <p className="text-gray-300 leading-relaxed">
+              Java, C#, Python, C++
+            </p>
+          </div>
 
-    {/* Backend & Web */}
-    <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-purple-400 transition">
-      <h3 className="text-xl font-semibold mb-4 text-purple-300">
-        Backend & Web
-      </h3>
-      <p className="text-gray-300 leading-relaxed">
-        Spring Boot, REST APIs, Maven, HTML, CSS, JavaScript
-      </p>
-    </div>
+          {/* Backend & Web */}
+          <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-purple-400 transition">
+            <h3 className="text-xl font-semibold mb-4 text-purple-300">
+              Backend & Web
+            </h3>
+            <p className="text-gray-300 leading-relaxed">
+              Spring Boot, REST APIs, Maven, HTML, CSS, JavaScript
+            </p>
+          </div>
 
-    {/* Tools */}
-    <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-green-400 transition">
-      <h3 className="text-xl font-semibold mb-4 text-green-300">
-        Tools
-      </h3>
-      <p className="text-gray-300 leading-relaxed">
-        IntelliJ IDEA, VS Code, Git, GitHub, BlueJ, Code::Blocks
-      </p>
-    </div>
+          {/* Tools */}
+          <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-green-400 transition">
+            <h3 className="text-xl font-semibold mb-4 text-green-300">
+              Tools
+            </h3>
+            <p className="text-gray-300 leading-relaxed">
+              IntelliJ IDEA, VS Code, Git, GitHub, BlueJ, Code::Blocks
+            </p>
+          </div>
 
-    {/* Databases */}
-    <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-yellow-400 transition">
-      <h3 className="text-xl font-semibold mb-4 text-yellow-300">
-        Databases
-      </h3>
-      <p className="text-gray-300 leading-relaxed">
-        SQL Fundamentals, MySQL
-      </p>
-    </div>
+          {/* Databases */}
+          <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-yellow-400 transition">
+            <h3 className="text-xl font-semibold mb-4 text-yellow-300">
+              Databases
+            </h3>
+            <p className="text-gray-300 leading-relaxed">
+              SQL Fundamentals, MySQL
+            </p>
+          </div>
+          <div className="bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-cyan-400 transition">
 
-  </div>
+          <h3 className="text-xl font-semibold mb-4 text-cyan-300">
+          Currently Learning
+          </h3>
+
+          <p className="text-gray-300 leading-relaxed">
+          Docker, CI/CD, GitHub Actions, Swagger/OpenAPI, Microservices
+          </p>
+
+          </div>
+        </div>
 
 </section>
 
@@ -196,9 +276,11 @@ export default function Home() {
     </p>
 
     <p className="text-gray-400 mt-4 leading-relaxed text-sm">
-      This degree provides a strong foundation in software development, systems analysis, database design, and computer networks.
-      Throughout the program, I have gained practical experience in object-oriented programming, web development, and problem-solving using multiple programming languages.
-      The curriculum emphasizes both theoretical computer science principles and hands-on software engineering practices, preparing students for real-world IT and development roles.
+      My degree has equipped me with strong foundations in software engineering,
+      object-oriented programming, database systems, networking, systems analysis,
+      cybersecurity and web technologies. Through practical projects, I have gained
+      experience designing, developing and deploying software solutions while
+      following industry-standard development practices.
     </p>
 
   </div>
