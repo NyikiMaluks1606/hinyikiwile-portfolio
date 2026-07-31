@@ -1,9 +1,6 @@
 export default function Home() {
   return (
     <main className="relative min-h-screen bg-black text-white overflow-x-hidden">
-        <h1 className="text-red-500 text-6xl">
-          TEST VERSION
-        </h1>
       {/* 🌌 Background Glow */}
       <div className="fixed inset-0 -z-10">
         <div className="absolute inset-0 bg-black"></div>
