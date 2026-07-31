@@ -258,29 +258,55 @@ export default function Home() {
       {/* 🎓 EDUCATION */}
       <section id="education" className="py-20 text-center px-6">
 
-  <h2 className="text-3xl font-bold mb-8 text-green-400">
-    Education
-  </h2>
+              <h2 className="text-3xl font-bold mb-8 text-green-400">
+                 Education
+            </h2>
 
-  <div className="max-w-2xl mx-auto bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-green-400 transition text-left">
+            <div className="max-w-2xl mx-auto bg-black/40 border border-gray-800 p-6 rounded-2xl backdrop-blur-md hover:border-green-400 transition text-left">
 
-    <p className="text-xl font-semibold text-white">
-      North West University (2022 - Present)
-    </p>
+            <p className="text-xl font-semibold text-white">
+              North-West University (2022 – Present)
+            </p>
 
-    <p className="text-gray-300 mt-1">
-      BSc Information Technology — Final Year
-    </p>
+            <p className="text-gray-300 mt-1">
+              BSc Information Technology — Final Year
+            </p>
 
-    <p className="text-gray-400 mt-4 leading-relaxed text-sm">
-      My degree has equipped me with strong foundations in software engineering,
-      object-oriented programming, database systems, networking, systems analysis,
-      cybersecurity and web technologies. Through practical projects, I have gained
-      experience designing, developing and deploying software solutions while
-      following industry-standard development practices.
-    </p>
+            <p className="text-gray-400 mt-4 leading-relaxed text-sm">
+              My degree has equipped me with strong foundations in software engineering,
+              object-oriented programming, database systems, networking, systems analysis,
+              cybersecurity, and web technologies. Through practical projects, I have gained
+              experience designing, developing, and deploying software solutions while
+              following industry-standard development practices.
+            </p>
 
-  </div>
+            {/* Certifications */}
+            <div className="mt-8 border-t border-gray-700 pt-6">
+              <h3 className="text-lg font-semibold text-cyan-400 mb-4">
+                Certifications
+              </h3>
+
+              <ul className="space-y-3 text-gray-300">
+                <li>
+                  🛡️ <span className="font-semibold text-white">
+                    Cisco Networking Academy
+                  </span>
+                  <br />
+                  Introduction to Cybersecurity
+                </li>
+
+                <li>
+                  ☁️ <span className="font-semibold text-white">
+                    Oracle
+                  </span>
+                  <br />
+                  Oracle Cloud Infrastructure (OCI) 2025 Certified
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
 
 </section>
 
