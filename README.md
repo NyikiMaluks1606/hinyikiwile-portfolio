@@ -2,73 +2,119 @@
 
 Welcome to my personal developer portfolio!
 
-This portfolio showcases my background, technical skills, academic achievements, and software development projects. It serves as a central place where recruiters, employers, and fellow developers can learn more about me and explore the work I've built throughout my journey as an Information Technology student.
+This repository contains the source code for my portfolio website, where I showcase my background, technical skills, education, and software development projects. It provides recruiters, employers, and fellow developers with an overview of my work, experience, and development journey.
 
 ## 🌐 Live Website
 
-**Portfolio:** https://hinyikiwile-portfolio.vercel.app 
+**Portfolio:** [https://hinyikiwile-portfolio.vercel.app](https://hinyikiwile-portfolio.vercel.app)
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a final-year BSc Information Technology student at North-West University with a strong interest in software development, backend engineering, and enterprise application development.
+I am a **BSc Information Technology graduate from North-West University** and a Software Developer based in South Africa.
 
-I enjoy designing and building software that solves real-world problems while continuously improving my programming, problem-solving, and software engineering skills.
+My interests include backend engineering, application security, full-stack development, and building reliable software systems.
 
-I am currently seeking graduate and internship opportunities where I can contribute, learn from experienced developers, and continue growing as a software engineer.
+I enjoy developing practical applications, designing REST APIs, working with databases, and exploring secure software development practices. I am particularly interested in building solutions that address real-world problems while continuously strengthening my technical and problem-solving skills.
+
+I am open to opportunities where I can contribute to development teams, work on meaningful software projects, and continue growing as a software developer.
 
 ---
 
 ## ✨ Portfolio Features
 
-- Responsive modern UI
-- Cyber-inspired design with neon aesthetics
+- Responsive design for desktop and mobile devices
+- Modern dark interface with a cyber-inspired aesthetic
+- Professional introduction and About section
+- Technical skills and technologies overview
+- Featured software development projects
+- Education and certifications section
 - Downloadable CV
-- Professional project showcase
-- Skills and technologies overview
-- Education section
-- Contact information
-- Links to GitHub repositories
-- Project documentation downloads
+- Contact information and professional links
+- Links to project repositories and documentation
 
 ---
 
 ## 🛠️ Technologies Used
 
-### Frontend
-
+### Frontend Development
 - Next.js
 - React
 - TypeScript
 - Tailwind CSS
+- HTML
+- CSS
 
 ### Development Tools
-
 - Visual Studio Code
 - Git
 - GitHub
+- npm
 
 ### Deployment
-
 - Vercel
 
 ---
 
 ## 📂 Featured Projects
 
-Some of the projects showcased include:
+### 1. SecureAuthSystem
 
-- Enterprise Network Infrastructure Design
-- Authentication System *(In Development)*
+**Status:** In Development
 
-More projects will be added as they are completed.
+A full-stack authentication and user management system built with a focus on application security and backend engineering.
+
+Key functionality includes:
+
+- User registration and email verification
+- Secure password hashing using BCrypt
+- JWT-based authentication
+- Access and refresh token management
+- HttpOnly authentication cookies
+- CSRF protection
+- Role-based access control (USER and ADMIN)
+- User profile management
+- Administrative user management
+- Automated backend testing
+- API documentation with Swagger/OpenAPI
+
+**Technologies:** Java 21, Spring Boot, Spring Security, Spring Data JPA, Hibernate, MySQL, Maven, JWT, JUnit, Next.js and REST APIs.
+
+**Repository:** [SecureAuthSystem](https://github.com/NyikiMaluks1606/secure-auth-system)
+
+### 2. Enterprise Network Infrastructure Design
+
+A network infrastructure design project developed using Cisco Packet Tracer.
+
+The project demonstrates fundamental networking and infrastructure concepts, including:
+
+- Network topology design
+- VLAN configuration
+- Router and switch configuration
+- DHCP and DNS services
+- Network segmentation
+- Infrastructure planning and documentation
+
+**Technology:** Cisco Packet Tracer
+
+**Repository:** [Enterprise Network Infrastructure Design](https://github.com/tibz-dev/office-network-design-cmpg315)
+
+---
+
+## 🎓 Education
+
+**North-West University (NWU)**
+
+Bachelor of Science in Information Technology
+
+BSc Information Technology Graduate
 
 ---
 
 ## 📄 Resume
 
-A downloadable copy of my CV is available directly from the portfolio website.
+A downloadable copy of my CV is available directly from my portfolio website.
 
 ---
 
@@ -77,62 +123,67 @@ A downloadable copy of my CV is available directly from the portfolio website.
 **Email:** hinyikiwile17@gmail.com
 
 **LinkedIn:**  
-https://www.linkedin.com/in/hinyikiwile-maluleke-10a4403b1
+[linkedin.com/in/hinyikiwile-maluleke-10a4403b1](https://www.linkedin.com/in/hinyikiwile-maluleke-10a4403b1)
 
 **GitHub:**  
-https://github.com/NyikiMaluks1606
+[github.com/NyikiMaluks1606](https://github.com/NyikiMaluks1606)
 
 ---
 
 ## 🚀 Running the Project Locally
 
-Clone the repository:
+To run the portfolio locally, follow these steps.
+
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/NyikiMaluks1606/hinyikiwile-portfolio.git
 ```
 
-Navigate into the project:
+### 2. Navigate into the project directory
 
 ```bash
 cd hinyikiwile-portfolio
 ```
 
-Install dependencies:
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-Start the development server:
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-Open your browser and visit:
+### 5. Open the application
 
-```
+Visit:
+
+```text
 http://localhost:3000
 ```
 
 ---
 
-## 🎯 Future Improvements
+## 🔮 Future Enhancements
 
-- Dark/Light mode toggle
-- Blog section
-- Project filtering
-- Animations
+Potential improvements to the portfolio include:
+
+- Dark and light theme switching
+- Blog and technical articles section
+- Enhanced project filtering
+- Additional animations and interactions
 - Contact form with email integration
 - GitHub activity integration
-- Interactive project timeline
 
 ---
 
 ## 📜 License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT License. See the `LICENSE` file for details.
 
 ---
 
@@ -140,8 +191,8 @@ This project is licensed under the MIT License.
 
 **Hinyikiwile Maluleke**
 
-BSc Information Technology (Final Year)
+BSc Information Technology Graduate | Software Developer
 
-Aspiring Software Developer
+**GitHub:** [NyikiMaluks1606](https://github.com/NyikiMaluks1606)
 
-GitHub: https://github.com/NyikiMaluks1606
+**Portfolio:** [hinyikiwile-portfolio.vercel.app](https://hinyikiwile-portfolio.vercel.app)
