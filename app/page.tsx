@@ -1,6 +1,7 @@
 
 const navigation = [
   { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
   { label: "Education", href: "#education" },
@@ -207,6 +208,137 @@ export default function Home() {
 
         </div>
       </section>
+
+      
+      {/* ABOUT */}
+      <section
+        id="about"
+        className="scroll-mt-24 border-y border-white/5 bg-white/[0.02] px-6 py-24"
+      >
+        <div className="mx-auto max-w-7xl">
+
+          <div className="mb-12">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-cyan-400">
+              A Little About Me
+            </p>
+
+            <h2 className="mt-3 text-4xl font-bold">
+              Beyond the code.
+            </h2>
+
+            <p className="mt-4 max-w-2xl leading-7 text-slate-400">
+              My background, approach to software development
+              and the areas of technology I'm passionate about.
+            </p>
+          </div>
+
+          <div className="grid gap-12 md:grid-cols-[1.2fr_0.8fr]">
+
+            {/* ABOUT DESCRIPTION */}
+            <div className="space-y-6 text-slate-300">
+
+              <p className="text-lg leading-8">
+                I'm an Information Technology graduate from
+                North-West University and a Software Developer
+                interested in building practical, reliable and
+                secure software applications.
+              </p>
+
+              <p className="leading-8">
+                My development interests centre around backend
+                engineering, application security and full-stack
+                development. I particularly enjoy working with
+                Java and Spring Boot to build REST APIs, implement
+                application logic and develop secure backend systems.
+              </p>
+
+              <p className="leading-8">
+                Through my projects, I've gained hands-on experience
+                with authentication, authorization, database
+                integration, API development and modern frontend
+                technologies. I also enjoy understanding how the
+                different parts of an application work together,
+                from the backend infrastructure to the user interface.
+              </p>
+
+              <p className="leading-8">
+                I'm continuously strengthening my engineering skills,
+                exploring new technologies and looking for opportunities
+                to contribute to meaningful software development work.
+              </p>
+
+              <div className="pt-3">
+                <a
+                  href="#contact"
+                  className="inline-flex items-center gap-2 font-semibold text-cyan-400 transition hover:text-cyan-300"
+                >
+                  Let's connect
+                  <span>→</span>
+                </a>
+              </div>
+
+            </div>
+
+            {/* PROFESSIONAL FOCUS */}
+            <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-1">
+
+              <article className="rounded-2xl border border-cyan-400/20 bg-[#10162a] p-6 transition hover:border-cyan-400/50">
+
+                <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-cyan-400/10 text-xl text-cyan-300">
+                  {"</>"}
+                </div>
+
+                <h3 className="text-lg font-semibold">
+                  Backend Engineering
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-slate-400">
+                  Developing APIs, application logic, authentication
+                  systems and database-driven applications.
+                </p>
+
+              </article>
+
+              <article className="rounded-2xl border border-violet-400/20 bg-[#10162a] p-6 transition hover:border-violet-400/50">
+
+                <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-violet-400/10 text-xl text-violet-300">
+                  {"🔐"}
+                </div>
+
+                <h3 className="text-lg font-semibold">
+                  Application Security
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-slate-400">
+                  Implementing secure authentication, access control,
+                  token management and application protection.
+                </p>
+
+              </article>
+
+              <article className="rounded-2xl border border-blue-400/20 bg-[#10162a] p-6 transition hover:border-blue-400/50">
+
+                <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-blue-400/10 text-xl text-blue-300">
+                  {"⚡"}
+                </div>
+
+                <h3 className="text-lg font-semibold">
+                  Full-Stack Development
+                </h3>
+
+                <p className="mt-3 text-sm leading-7 text-slate-400">
+                  Connecting backend services with modern web
+                  interfaces to build complete applications.
+                </p>
+
+              </article>
+
+            </div>
+          </div>
+
+        </div>
+      </section>
+
 
       {/* PROJECTS */}
       <section
